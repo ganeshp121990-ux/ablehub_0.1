@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AbleHub is a community app for people with disabilities in Australia. Discover inclusive events, meet your people and connect on your terms.">
+<meta name="theme-color" content="#f7f3fb"><title>AbleHub | Your people. Your place.</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="experience.css"><link rel="stylesheet" href="hero-motion.css"><link rel="icon" type="image/svg+xml" href="assets/Able_Logo.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="nav-wrap">
+  <nav class="nav max" aria-label="Main navigation">
+    <a class="logo" href="#top" aria-label="AbleHub home"><span class="brand-logo"><img src="assets/Able_Logo.svg" alt="" aria-hidden="true"></span></a>
+    <button class="mobile-toggle outline" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links"><a href="#explore">Explore the app</a><a href="#community">Our community</a><a href="/help-support/">Help &amp; support</a></div>
+    <div class="nav-actions"><button class="access-btn" id="accessOpen"><span aria-hidden="true" class="access-symbol">◎</span><span>Accessibility</span></button><a class="button primary nav-cta" href="#get-app">Get the app</a></div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero max" id="top" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <span class="eyebrow"><span class="green-dash"></span> AUSTRALIA'S DISABILITY COMMUNITY</span>
+    <h1 id="hero-title">Your people.<br><span class="purple">Your place<span class="green">.</span></span></h1>
+    <p class="lead">Discover inclusive events, find registered NDIS providers and connect with people who share your interests.</p>
+    <div class="hero-actions"><a class="button primary" href="#get-app">Get started</a><a class="button outline" href="#explore">Explore AbleHub</a></div>
+    <div class="launch-countdown" aria-labelledby="launch-title">
+      <div class="launch-meta"><span class="launch-dot" aria-hidden="true"></span><strong id="launch-title">Launching <time datetime="2027-01-05">5 January 2027</time></strong></div>
+      <div class="countdown-grid" role="timer" aria-label="Time until launch">
+        <div class="countdown-unit"><span id="count-days">00</span><small>Days</small></div>
+        <div class="countdown-unit"><span id="count-hours">00</span><small>Hours</small></div>
+        <div class="countdown-unit"><span id="count-mins">00</span><small>Minutes</small></div>
+        <div class="countdown-unit"><span id="count-secs">00</span><small>Seconds</small></div>
+      </div>
+      <p class="countdown-note" id="count-note">Melbourne time (AEDT)</p>
+    </div>
+  </div>
+  <div class="hero-visual hero-showcase" id="hero-showcase" role="region" aria-label="Interactive AbleHub app design preview" data-scene="events">
+    <div class="showcase-stage">
+      <div class="showcase-halo" aria-hidden="true"></div>
+      <div class="showcase-ring ring-one" aria-hidden="true"></div><div class="showcase-ring ring-two" aria-hidden="true"></div>
+      <div class="hero-photo showcase-photo" role="img" aria-label="Friends laughing together while sharing a creative activity"></div>
+      <div class="showcase-preview-label"><span class="preview-mark" aria-hidden="true">✳</span> App design preview</div>
+      <div class="showcase-float-icon float-heart" aria-hidden="true">♡</div><div class="showcase-float-icon float-spark" aria-hidden="true">✳</div>
+      <div class="showcase-phone-position">
+        <div class="phone showcase-phone">
+          <div class="showcase-screen is-active" data-hero-screen="events"><img src="assets/events.webp" alt="AbleHub app preview showing inclusive event listings and filters" width="709" height="1536"></div>
+          <div class="showcase-screen" data-hero-screen="directory" aria-hidden="true">
+            <div class="showcase-directory" aria-label="Illustrative directory app design with sample providers">
+              <div class="demo-logo"><img src="assets/Able_Logo.svg" alt="AbleHub"></div>
+              <div class="demo-title">Directory</div><div class="demo-subtitle">Find support that fits.</div>
+              <div class="demo-search"><span aria-hidden="true">⌕</span> Search providers</div>
+              <div class="demo-filter"><span>All</span><span>Nearby</span></div>
+              <div class="demo-provider"><b>Example Support Co.</b><small>Daily living support</small><span>Sample listing</span></div>
+              <div class="demo-provider"><b>Example Community Care</b><small>Community participation</small><span>Sample listing</span></div>
+              <div class="demo-provider"><b>Example Allied Health</b><small>Allied health</small><span>Sample listing</span></div>
+              <div class="demo-bottom">Illustrative design</div>
+            </div>
+          </div>
+          <div class="showcase-screen" data-hero-screen="chats" aria-hidden="true"><img src="assets/chats.webp" alt="AbleHub app preview showing private conversations and community chats" width="709" height="1536"></div>
+        </div>
+      </div>
+      <div class="showcase-card hero-photo-caption" aria-hidden="true">
+        <div class="showcase-card-icon" id="hero-card-icon">▦</div>
+        <div class="showcase-card-copy"><strong id="hero-card-title">Find your next moment.</strong><span id="hero-card-text">Discover inclusive events.</span></div>
+      </div>
+    </div>
+    <div class="showcase-controls" hidden>
+      <div class="showcase-options" role="group" aria-label="Choose an app preview">
+        <button type="button" data-hero-choice="events" aria-pressed="true">Events</button>
+        <button type="button" data-hero-choice="directory" aria-pressed="false">Directory</button>
+        <button type="button" data-hero-choice="chats" aria-pressed="false">Messaging</button>
+      </div>
+      <button type="button" class="showcase-pause" id="hero-playback" aria-label="Pause preview animation"><span class="playback-symbol" aria-hidden="true">Ⅱ</span><span class="playback-text">Pause</span></button>
+    </div>
+    <p class="sr-only" id="hero-preview-status" role="status"></p>
+  </div>
+</section>
+<div class="strip"><div class="max strip-inner"><div><span class="strip-icon" aria-hidden="true">✳</span> Real connections</div><div><span class="strip-icon" aria-hidden="true">♡</span> Inclusive experiences</div><div><span class="strip-icon" aria-hidden="true">◎</span> Designed around you</div></div></div>
+<section class="section max" id="explore">
+  <div class="section-head"><div><span class="kicker">EXPLORE ABLEHUB</span><h2>Good things happen<br>when we <span class="purple">connect.</span></h2></div><p>Explore events, discover registered NDIS providers and connect with your community at your own pace.</p></div>
+  <div class="explorer">
+    <div class="tab-list" role="tablist" aria-label="Explore app features">
+      <button role="tab" aria-selected="true" aria-controls="feature-panel" id="tab-events" data-feature="events"><span class="tab-icon" aria-hidden="true">▦</span> Events</button>
+      <button role="tab" aria-selected="false" aria-controls="feature-panel" id="tab-directory" data-feature="directory" tabindex="-1"><span class="tab-icon" aria-hidden="true">⌂</span> Directory</button>
+      <button role="tab" aria-selected="false" aria-controls="feature-panel" id="tab-chats" data-feature="chats" tabindex="-1"><span class="tab-icon" aria-hidden="true">◯</span> Messaging</button>
+    </div>
+    <div class="explorer-panel" id="feature-panel" role="tabpanel" aria-labelledby="tab-events" tabindex="0">
+      <div class="feature-copy">
+        <div class="feature-mark" aria-hidden="true" id="feature-mark">▦</div>
+        <h3 id="feature-title">Find your next moment.</h3>
+        <p id="feature-description">From community celebrations to activities close to home, find experiences you can look forward to.</p>
+        <ul class="check-list" id="feature-list"><li>Discover inclusive events</li><li>Explore free and nearby activities</li><li>Find event details in one place</li></ul>
+        <a class="button primary" href="#get-app">Explore in AbleHub</a>
+      </div>
+      <div class="feature-art">
+        <div class="feature-orb"></div>
+        <div class="phone phone-feature" id="feature-phone"><img id="feature-image" src="assets/events.webp" alt="Example AbleHub events screen showing event listings and filters"></div>
+        <div class="phone directory-phone" id="directory-phone" hidden aria-label="Illustrative directory app design">
+          <div class="directory-screen"><img class="directory-logo" src="assets/Able_Logo.svg" alt="AbleHub"><div class="directory-demo-label">Illustrative design</div><h4>Directory</h4><p>Find support that fits.</p><div class="directory-search">⌕ &nbsp; Search providers</div>
+          <div class="directory-result"><span class="directory-icon" aria-hidden="true">⌂</span><strong>Example Support Co.</strong><small>Daily living support</small><span class="directory-badge">Sample listing</span></div>
+          <div class="directory-result"><span class="directory-icon" aria-hidden="true">♡</span><strong>Example Community Care</strong><small>Community participation</small><span class="directory-badge">Sample listing</span></div>
+          <div class="directory-result"><span class="directory-icon" aria-hidden="true">✳</span><strong>Example Allied Health</strong><small>Allied health</small><span class="directory-badge">Sample listing</span></div><div class="directory-bottom">Home &nbsp; Events &nbsp; Chats &nbsp; Profile</div></div></div>
+        <span class="feature-note">Design preview</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="community section" id="community">
+  <div class="max community-inner">
+    <div class="community-photo photo-event" role="img" aria-label="A group of adults laughing and enjoying a community music event"></div>
+    <div class="community-copy"><span class="kicker">A COMMUNITY BUILT AROUND YOU</span><h2>Life is better<br> <span class="purple">together.</span></h2><p>It's about more than finding support. It's about making plans, sharing interests, having a laugh and being part of something.</p><p>AbleHub brings people with disabilities, families, support workers and the wider disability community closer together.</p><a class="button outline" href="#get-app">Be part of AbleHub</a></div>
+  </div>
+</section>
+<section class="section max" id="opportunities">
+  <div class="section-head"><div><span class="kicker">ONE COMMUNITY, MORE POSSIBILITIES</span><h2>Make it <span class="purple">your own.</span></h2></div><p>Explore the wider AbleHub vision. These ideas are for future releases, not the initial launch.</p></div>
+  <div class="opportunity-grid">
+    <article class="opportunity tint-green"><div class="opportunity-icon" aria-hidden="true">✳</div><h3>Games &amp; interests</h3><p>Find people who enjoy the things you do, from gaming to shared hobbies.</p></article>
+    <article class="opportunity tint-lavender"><div class="opportunity-icon" aria-hidden="true">◈</div><h3>Sport &amp; activities</h3><p>Explore ways to move, play and get involved in your community.</p></article>
+    <article class="opportunity tint-lavender"><div class="opportunity-icon" aria-hidden="true">▤</div><h3>Work opportunities</h3><p>Discover opportunities to take the next step in your employment journey.</p></article>
+    <article class="opportunity tint-green"><div class="opportunity-icon" aria-hidden="true">⌂</div><h3>Find services</h3><p>Explore disability businesses and services that may meet your needs.</p></article>
+  </div>
+  <p class="section-note">The first release focuses on Events, Directory and Messaging. Other ideas are part of our longer-term vision.</p>
+</section>
+<section class="section inclusive" id="accessibility">
+  <div class="max inclusive-inner">
+    <div><span class="kicker">ACCESSIBILITY &amp; INCLUSION</span><h2>Designed for<br><span class="green">different ways</span><br>of doing things.</h2><p>Everyone experiences technology differently. Make this website work for you with settings that are easy to find and use.</p><button class="button light" data-open-access>Try accessibility settings</button></div>
+    <div class="access-grid">
+      <article><span aria-hidden="true" class="access-tile-icon">Aa</span><h3>Read comfortably</h3><p>Adjust text size to suit your needs.</p></article>
+      <article><span aria-hidden="true" class="access-tile-icon">◐</span><h3>See clearly</h3><p>Switch to a higher contrast view.</p></article>
+      <article><span aria-hidden="true" class="access-tile-icon">≈</span><h3>Move at your pace</h3><p>Reduce motion and visual effects.</p></article>
+      <article><span aria-hidden="true" class="access-tile-icon">⌨</span><h3>Navigate your way</h3><p>Use your keyboard to explore the site.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section max support" id="support">
+  <div class="support-intro"><span class="kicker">HERE TO HELP</span><h2>Questions?<br><span class="purple">We're here.</span></h2><p>Getting started should be simple. If you need a hand, tell us how we can help.</p><a class="button outline" href="/help-support/">Explore the Help Centre</a></div>
+  <div class="faq">
+    <details><summary>Who is AbleHub for?</summary><p>AbleHub is designed for people with disabilities and the wider Australian disability community, including families, support workers and service providers.</p></details>
+    <details><summary>What can I do on AbleHub?</summary><p>The first release is designed around events, registered NDIS provider discovery and messaging, with access based on account eligibility.</p></details>
+    <details><summary>How do I access the app?</summary><p>Get in touch with our team for the current app availability and official download links.</p></details>
+    <details><summary>Can I change my accessibility settings?</summary><p>Yes. Use the Accessibility button at the top of this website to change text size, contrast and motion preferences.</p></details>
+    <details><summary>How can I report a concern?</summary><p>If you encounter concerning behaviour, use the app's reporting or help options when available, or contact the AbleHub team. Always contact emergency services on 000 if immediate help is required.</p></details>
+  </div>
+</section>
+<section class="get-app max" id="get-app">
+  <div class="get-content"><span class="kicker">YOUR NEXT CONNECTION STARTS HERE</span><h2>Your people.<br>Your place<span class="green">.</span></h2><p>Ready to take the next step? Ask our team about getting started with AbleHub on your phone.</p><a class="button primary" href="/help-support/#getting-started">Get app access information</a></div>
+  <div class="get-art"><div class="phone"><img src="assets/welcome.webp" alt="AbleHub app welcome screen: Your people. Your place."></div></div>
+</section>
+</main>
+<footer class="max footer"><div class="footer-top"><div><a class="logo" href="#top" aria-label="AbleHub home"><span class="brand-logo"><img src="assets/Able_Logo.svg" alt="" aria-hidden="true"></span></a><p>Events. Conversations. Connection.</p></div><nav aria-label="Footer navigation"><a href="#explore">Explore</a><a href="/help-support/">Help &amp; support</a><a href="/privacy-policy/">Privacy policy</a><a href="/terms-of-service/">Terms &amp; conditions</a></nav><button class="access-btn" data-open-access>Accessibility settings</button></div><div class="footer-bottom"><span>© 2026 AbleHub. Made for connection.</span><span>Australia</span></div></footer>
+<dialog id="accessDialog" aria-labelledby="access-title"><div class="dialog-head"><h2 id="access-title">Accessibility settings</h2><button class="close-btn" aria-label="Close accessibility settings" id="accessClose">×</button></div><p>Choose what works best for you.</p>
+  <fieldset><legend>Text size</legend><div class="size-controls"><button class="setting-button" data-size="100" aria-pressed="true">Default</button><button class="setting-button" data-size="115" aria-pressed="false">Large</button><button class="setting-button" data-size="130" aria-pressed="false">Larger</button></div></fieldset>
+  <label class="switch-row"><span><strong>High contrast</strong><small>Stronger contrast between text and backgrounds</small></span><input type="checkbox" id="contrast"></label>
+  <label class="switch-row"><span><strong>Reduce motion</strong><small>Turn off decorative transitions</small></span><input type="checkbox" id="motion"></label>
+  <label class="switch-row"><span><strong>Underline links</strong><small>Make links easier to identify</small></span><input type="checkbox" id="underline"></label>
+  <button class="button outline reset" id="resetAccess">Reset to defaults</button><button class="button primary done" id="doneAccess">Done</button><p class="sr-only" id="settingsStatus" aria-live="polite"></p>
+</dialog>
+<script src="app.js"></script><script src="experience.js"></script><script src="hero-motion.js"></script>
+</body>
+</html>
