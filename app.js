@@ -30,8 +30,8 @@ const navToggle=document.querySelector('.mobile-toggle'),navLinks=document.query
 navToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));navToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
 navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.setAttribute('aria-label','Open navigation');}));
 
-// Countdown to the start of 5 January 2027 in Melbourne (AEDT, UTC+11).
-const launchTime = new Date('2027-01-05T00:00:00+11:00').getTime();
+// Countdown to the start of 10 January 2027 in Melbourne (AEDT, UTC+11).
+const launchTime = new Date('2027-01-10T00:00:00+11:00').getTime();
 const countdownElements=['days','hours','mins','secs'].map(unit=>document.getElementById('count-'+unit));
 function updateCountdown(){
   const remaining=Math.max(0,Math.ceil((launchTime-Date.now())/1000));
